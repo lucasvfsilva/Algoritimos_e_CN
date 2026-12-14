@@ -1,4 +1,4 @@
-# Códigos de estudo: Cálculo Numérico e Algoritmos (UFRN, 2026.2)
+# Cálculo Numérico e Algoritmos
 
 Material que usei para estudar para as provas de duas disciplinas de Engenharia da Computação na UFRN, no semestre 2026.2.
 
